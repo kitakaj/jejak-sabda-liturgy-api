@@ -100,9 +100,9 @@ def fetch_month_schedule(year: int, month: int) -> dict[str, dict]:
 
     soup = BeautifulSoup(resp.text, "html.parser")
 
-    print(f"[INFO] {year}-{month:02d} status={resp.status_code} len={len(resp.text)}")
-    print("[INFO] tables:", len(soup.select("table")), "tds:", len(soup.select("td")), "k_tbl_td:", len(soup.select("td.k_tbl_td")))
-    print("[SAMPLE]", re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:400])
+    print(f"[INFO] {year}-{month:02d} status={resp.status_code} len={len(resp.text)}", flush=True)
+    print("[INFO] k_tbl_td:", len(soup.select("td.k_tbl_td")), "tables:", len(soup.select("table")), flush=True)
+    print("[SAMPLE]", re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:400], flush=True)
 
     days_data: dict[str, dict] = {}
 
