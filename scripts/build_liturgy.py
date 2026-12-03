@@ -1,18 +1,18 @@
 import json
-import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
-import requests
 from bs4 import BeautifulSoup
 
+BASE_DATA_HTML_DIR = Path("data/html")
 BASE_OUTPUT_DIR = Path("docs/v1")
 
 # Pemetaan singkatan umum ke singkatan baku LBI Indonesia (73 kitab)
 LBI_BOOK_NORMALIZER = {
     "Kej": "Kej", "Kel": "Kel", "Im": "Im", "Bil": "Bil", "Ul": "Ul",
     "Yos": "Yos", "Hak": "Hak", "Rut": "Rut",
-    "1Sam": "1Sam", "1 Sam": "1Sam", "2Sam": "2Sam", "2 Sam": "2Sam",
+    "1Sam": "1Sam", "1 Sam": "1Sam", "1Sm": "1Sam", "1 Sm": "1Sam",
+    "2Sam": "2Sam", "2 Sam": "2Sam", "2Sm": "2Sam", "2 Sm": "2Sam",
     "1Raj": "1Raj", "1 Raj": "1Raj", "2Raj": "2Raj", "2 Raj": "2Raj",
     "1Taw": "1Taw", "1 Taw": "1Taw", "2Taw": "2Taw", "2 Taw": "2Taw",
     "Ezr": "Ezr", "Neh": "Neh",
@@ -33,6 +33,32 @@ LBI_BOOK_NORMALIZER = {
     "1Yoh": "1Yoh", "1 Yoh": "1Yoh", "2Yoh": "2Yoh", "2 Yoh": "2Yoh", "3Yoh": "3Yoh", "3 Yoh": "3Yoh",
     "Yud": "Yud", "Why": "Why",
 }
+
+
+def read_html_file(html_path: Path) -> str:
+    """Membaca file HTML lokal dengan mendeteksi charset/encoding yang sesuai."""
+    raw_bytes = html_path.read_bytes()
+
+    # Cek deklarasi charset pada meta tag (mis. iso-8859-1 / utf-8)
+    head_snippet = raw_bytes[:4096].decode("ascii", errors="ignore").lower()
+    charset_match = re.search(r"charset=([a-z0-9_-]+)", head_snippet)
+    candidates: list[str] = []
+    if charset_match:
+        candidates.append(charset_match.group(1).strip())
+    candidates.extend(["utf-8", "cp1252", "iso-8859-1"])
+
+    tried: set[str] = set()
+    for enc in candidates:
+        enc_norm = enc.lower()
+        if enc_norm in tried:
+            continue
+        tried.add(enc_norm)
+        try:
+            return raw_bytes.decode(enc)
+        except (UnicodeDecodeError, LookupError):
+            continue
+
+    return raw_bytes.decode("utf-8", errors="replace")
 
 
 def normalize_reference(raw: str | None) -> str | None:
@@ -82,28 +108,38 @@ def normalize_color(raw_color: str) -> str:
     return "Hijau"
 
 
-def fetch_month_schedule(year: int, month: int) -> dict[str, dict]:
-    url = f"https://www.imankatolik.or.id/kalender.php?b={month}&t={year}"
-    headers = {
-        "User-Agent": (
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-            "AppleWebKit/537.36 (KHTML, like Gecko) "
-            "Chrome/124.0.0.0 Safari/537.36"
-        )
+def extract_readings_from_text(alkitab_text: str) -> dict[str, str | None]:
+    refs = re.findall(
+        r"(?:[1-3]\s?)?[A-Za-z]{2,4}\.?\s*\d+:\d+[\d,\-\sa-z]*",
+        alkitab_text,
+    )
+    cleaned_refs = [r for r in (normalize_reference(x) for x in refs) if r]
+
+    reading_1 = cleaned_refs[0] if len(cleaned_refs) >= 1 else None
+    psalm = cleaned_refs[1] if len(cleaned_refs) >= 2 else None
+    reading_2 = cleaned_refs[2] if len(cleaned_refs) >= 4 else None
+    gospel = cleaned_refs[-1] if len(cleaned_refs) >= 3 else None
+
+    return {
+        "reading_1": reading_1,
+        "psalm": psalm,
+        "reading_2": reading_2,
+        "gospel": gospel,
     }
-    resp = requests.get(url, headers=headers, timeout=25)
-    resp.raise_for_status()
 
-    # Gunakan encoding yang terdeteksi jika iso-8859-1 / tidak jelas
-    if not resp.encoding or resp.encoding.lower() == "iso-8859-1":
-        resp.encoding = resp.apparent_encoding or "iso-8859-1"
 
-    soup = BeautifulSoup(resp.text, "html.parser")
+def parse_month_html(year: int, month: int) -> dict[str, dict] | None:
+    """
+    Membaca dan mem-parsing file lokal data/html/{year}/{month:02d}.html.
+    Mengembalikan None jika file belum ada (agar data lama tidak tertimpa).
+    """
+    html_file = BASE_DATA_HTML_DIR / f"{year:04d}" / f"{month:02d}.html"
+    if not html_file.exists():
+        print(f"[INFO] Lewati {year}-{month:02d}: {html_file} tidak ditemukan.", flush=True)
+        return None
 
-    print(f"[INFO] {year}-{month:02d} status={resp.status_code} len={len(resp.text)}", flush=True)
-    print("[INFO] k_tbl_td:", len(soup.select("td.k_tbl_td")), "tables:", len(soup.select("table")), flush=True)
-    print("[SAMPLE]", re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:400], flush=True)
-
+    html_text = read_html_file(html_file)
+    soup = BeautifulSoup(html_text, "html.parser")
     days_data: dict[str, dict] = {}
 
     cells = soup.select("td.k_tbl_td")
@@ -123,91 +159,111 @@ def fetch_month_schedule(year: int, month: int) -> dict[str, dict]:
         alkitab_el = cell.select_one(".k_alkitab")
         pakaian_el = cell.select_one(".k_pakaian")
 
-        celebration = (
-            re.sub(r"\s+", " ", perayaan_el.get_text(" ", strip=True))
-            if perayaan_el
-            else "Hari Biasa"
-        )
+        if perayaan_el:
+            celebration = re.sub(r"\s+", " ", perayaan_el.get_text(" ", strip=True))
+        else:
+            lines = [line.strip() for line in cell.get_text("\n").splitlines() if line.strip()]
+            celebration = lines[1] if len(lines) > 1 else "Hari Biasa"
 
         pakaian_text = pakaian_el.get_text(" ", strip=True) if pakaian_el else ""
+        if not pakaian_text:
+            pakaian_text = " ".join(cell.get("class", [])) + " " + (cell.get("style") or "")
         color = normalize_color(pakaian_text)
 
-        alkitab_text = alkitab_el.get_text(" | ", strip=True) if alkitab_el else ""
-        refs = re.findall(
-            r"(?:[1-3]\s?)?[A-Za-z]{2,4}\.?\s*\d+:\d+[\d,\-\sa-z]*",
-            alkitab_text,
+        alkitab_text = (
+            alkitab_el.get_text(" | ", strip=True)
+            if alkitab_el
+            else cell.get_text(" | ", strip=True)
         )
-        cleaned_refs = [r for r in (normalize_reference(x) for x in refs) if r]
-
-        reading_1 = cleaned_refs[0] if len(cleaned_refs) >= 1 else None
-        psalm = cleaned_refs[1] if len(cleaned_refs) >= 2 else None
-        reading_2 = cleaned_refs[2] if len(cleaned_refs) >= 4 else None
-        gospel = cleaned_refs[-1] if len(cleaned_refs) >= 3 else None
+        readings = extract_readings_from_text(alkitab_text)
 
         days_data[date_str] = {
             "season": detect_season(celebration, color),
             "color": color,
             "celebration": celebration,
-            "readings": {
-                "reading_1": reading_1,
-                "psalm": psalm,
-                "reading_2": reading_2,
-                "gospel": gospel,
-            },
+            "readings": readings,
         }
 
-    if not days_data:
-        print(
-            f"[DEBUG] {year}-{month:02d}: td.k_tbl_td={len(cells)}, "
-            f"len(html)={len(resp.text)}, title={soup.title.get_text(strip=True) if soup.title else '-'}"
-        )
-
+    print(
+        f"[OK] {year}-{month:02d}: {len(days_data)} tanggal ter-parse dari {html_file}",
+        flush=True,
+    )
     return days_data
 
+
+def load_existing_year_days(year: int) -> dict[str, dict]:
+    """Memuat data hari yang sudah ada di docs/v1/{year}.json jika tersedia."""
+    year_file = BASE_OUTPUT_DIR / f"{year:04d}.json"
+    if not year_file.exists():
+        return {}
+    try:
+        payload = json.loads(year_file.read_text(encoding="utf-8"))
+        if isinstance(payload.get("days"), dict):
+            return payload["days"]
+    except Exception as exc:
+        print(f"[WARN] Gagal membaca {year_file} lama: {exc}", flush=True)
+    return {}
+
+
 def build_year(year: int) -> None:
-    year_dir = BASE_OUTPUT_DIR / str(year)
+    year_dir = BASE_OUTPUT_DIR / f"{year:04d}"
     year_dir.mkdir(parents=True, exist_ok=True)
 
-    all_days: dict[str, dict] = {}
+    merged_days: dict[str, dict] = load_existing_year_days(year)
     generated_at = datetime.now(timezone.utc).isoformat()
+    has_any_update = False
 
     for month in range(1, 13):
-        month_days = fetch_month_schedule(year, month)
-        all_days.update(month_days)
+        parsed_days = parse_month_html(year, month)
+        if parsed_days is None:
+            continue
+
+        month_file = year_dir / f"{month:02d}.json"
+        if not parsed_days:
+            print(
+                f"[WARN] Hasil parse {year}-{month:02d} kosong; file {month_file} tidak ditulis/ditimpa.",
+                flush=True,
+            )
+            continue
 
         month_payload = {
             "year": year,
             "month": month,
             "calendar": "ID-KWI",
             "generated_at": generated_at,
-            "days": month_days,
+            "total_days": len(parsed_days),
+            "days": parsed_days,
         }
-        month_file = year_dir / f"{month:02d}.json"
         month_file.write_text(
             json.dumps(month_payload, ensure_ascii=False, indent=2),
             encoding="utf-8",
         )
 
-    year_payload = {
-        "year": year,
-        "calendar": "ID-KWI",
-        "generated_at": generated_at,
-        "total_days": len(all_days),
-        "days": all_days,
-    }
-    year_file = BASE_OUTPUT_DIR / f"{year}.json"
-    year_file.write_text(
-        json.dumps(year_payload, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+        # Hapus entri lama di bulan yang sama lalu ganti dengan hasil parse terbaru
+        prefix = f"{year:04d}-{month:02d}-"
+        for existing_key in [k for k in merged_days if k.startswith(prefix)]:
+            del merged_days[existing_key]
+        merged_days.update(parsed_days)
+        has_any_update = True
+
+    if merged_days and (has_any_update or not (BASE_OUTPUT_DIR / f"{year:04d}.json").exists()):
+        sorted_days = dict(sorted(merged_days.items()))
+        year_payload = {
+            "year": year,
+            "calendar": "ID-KWI",
+            "generated_at": generated_at,
+            "total_days": len(sorted_days),
+            "days": sorted_days,
+        }
+        year_file = BASE_OUTPUT_DIR / f"{year:04d}.json"
+        year_file.write_text(
+            json.dumps(year_payload, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+        print(f"[DONE] Menyimpan {year_file} ({len(sorted_days)} hari)", flush=True)
 
 
 if __name__ == "__main__":
     current_year = datetime.now(timezone.utc).year
-    target_years = [current_year, current_year + 1]
-    for y in target_years:
-        try:
-            build_year(y)
-            print(f"Berhasil membangun JSON liturgi tahun {y}")
-        except Exception as exc:
-            print(f"Peringatan saat memproses tahun {y}: {exc}")
+    for target_year in [current_year, current_year + 1]:
+        build_year(target_year)
