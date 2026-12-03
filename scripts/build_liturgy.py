@@ -99,6 +99,11 @@ def fetch_month_schedule(year: int, month: int) -> dict[str, dict]:
         resp.encoding = resp.apparent_encoding or "iso-8859-1"
 
     soup = BeautifulSoup(resp.text, "html.parser")
+
+    print(f"[INFO] {year}-{month:02d} status={resp.status_code} len={len(resp.text)}")
+    print("[INFO] tables:", len(soup.select("table")), "tds:", len(soup.select("td")), "k_tbl_td:", len(soup.select("td.k_tbl_td")))
+    print("[SAMPLE]", re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:400])
+
     days_data: dict[str, dict] = {}
 
     cells = soup.select("td.k_tbl_td")
