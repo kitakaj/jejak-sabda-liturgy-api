@@ -2,6 +2,349 @@
   "year": 2027,
   "month": 10,
   "calendar": "ID-KWI",
-  "generated_at": "2026-12-03T05:43:13.538469+00:00",
-  "days": {}
+  "generated_at": "2026-12-03T07:41:46.271389+00:00",
+  "total_days": 31,
+  "days": {
+    "2027-10-01": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Pesta St. Teresia dr Kanak-kanak Yesus",
+      "readings": {
+        "reading_1": "Yes 66:10-14c",
+        "psalm": "1Kor 12:31-13",
+        "reading_2": "Mzm 131:1,2,3",
+        "gospel": "1Kor 7:25-40"
+      }
+    },
+    "2027-10-02": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib Para Malaikat Pelindung Hari Sabtu Imam",
+      "readings": {
+        "reading_1": "Kel 23:20-23a",
+        "psalm": "Mzm 91:1-2",
+        "reading_2": "Mat 18:1-5",
+        "gospel": "2Raj 20:1-19"
+      }
+    },
+    "2027-10-03": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXVII",
+      "readings": {
+        "reading_1": "Kej 2:18-24",
+        "psalm": "Mzm 128:1-2,3,4-5,6",
+        "reading_2": "Ibr 2:9-11",
+        "gospel": "Yes 22:1-14"
+      }
+    },
+    "2027-10-04": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib St. Fransiskus dr Assisi",
+      "readings": {
+        "reading_1": "Yun 1:1-17",
+        "psalm": "Yun 2:2-4, 7",
+        "reading_2": "Luk 10:25-37",
+        "gospel": "Yes 30:1-18"
+      }
+    },
+    "2027-10-05": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Faustina Kowalska",
+      "readings": {
+        "reading_1": "Yun 3:1-10",
+        "psalm": "Mzm 130:1-2,3-4ab,7-8",
+        "reading_2": "Luk 10:38-42",
+        "gospel": "2Raj 18:17-36"
+      }
+    },
+    "2027-10-06": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Bruno",
+      "readings": {
+        "reading_1": "Yun 4:1-11",
+        "psalm": "Mzm 86:3-4,5-6,9-10",
+        "reading_2": "Luk 11:1-4",
+        "gospel": "2Raj 18:37"
+      }
+    },
+    "2027-10-07": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib SP Maria, Ratu Rosario",
+      "readings": {
+        "reading_1": "Mal 3:13-4",
+        "psalm": "Mzm 1:1-2,3,4,6",
+        "reading_2": "Luk 11:5-13",
+        "gospel": "Yes 37:21-35"
+      }
+    },
+    "2027-10-08": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Yl 1:13-15",
+        "psalm": "Mzm 9:2-3,6,16,8-9",
+        "reading_2": "Luk 11:15-26",
+        "gospel": "2Raj 21:1-18,23"
+      }
+    },
+    "2027-10-09": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Dionisius, Yohanes Leonardus",
+      "readings": {
+        "reading_1": "Yl 3:12-21",
+        "psalm": "Mzm 97:1-2,5-6,11-12",
+        "reading_2": "Luk 11:27-28",
+        "gospel": "Zef 1:1-7"
+      }
+    },
+    "2027-10-10": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXVIII",
+      "readings": {
+        "reading_1": "Keb 7:7-11",
+        "psalm": "Mzm 90:12-13,14-15,16-17",
+        "reading_2": "Ibr 4:12-13",
+        "gospel": "Zef 3:8-20"
+      }
+    },
+    "2027-10-11": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Yohanes XXIII",
+      "readings": {
+        "reading_1": "Rm 1:1-7",
+        "psalm": "Mzm 98:1,2-3ab,3cd-4",
+        "reading_2": "Luk 11:29-32",
+        "gospel": "Yer 1:1-19"
+      }
+    },
+    "2027-10-12": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 1:16-25",
+        "psalm": "Mzm 19:2-3,4-5",
+        "reading_2": "Luk 11:37-41",
+        "gospel": "Yer 2:1-13,20-25"
+      }
+    },
+    "2027-10-13": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 2:1-11",
+        "psalm": "Mzm 62:2-3",
+        "reading_2": "Luk 11:42-46",
+        "gospel": "Yer 3:1-5"
+      }
+    },
+    "2027-10-14": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Kalistus I",
+      "readings": {
+        "reading_1": "Rm 3:21-30",
+        "psalm": "Mzm 130:1-2,3-4b,4c-6",
+        "reading_2": "Luk 11:47-54",
+        "gospel": "Yer 4:5-8"
+      }
+    },
+    "2027-10-15": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib St. Teresia dr Yesus",
+      "readings": {
+        "reading_1": "Rm 4:1-8",
+        "psalm": "Mzm 32:1-2,5,11",
+        "reading_2": "Luk 12:1-7",
+        "gospel": "Yer 7:1-20"
+      }
+    },
+    "2027-10-16": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hedwig, Margarita Maria Alacoque",
+      "readings": {
+        "reading_1": "Rm 4:13,16-18",
+        "psalm": "Mzm 105:6-7,8-9,42-43",
+        "reading_2": "Luk 12:8-12",
+        "gospel": "Yer 9:2-12,17-22"
+      }
+    },
+    "2027-10-17": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXIX",
+      "readings": {
+        "reading_1": "Yes 53:10-11",
+        "psalm": "Mzm 33:4-5,18-19,20,22",
+        "reading_2": "Ibr 4:14-16",
+        "gospel": "2Raj 22:8,10"
+      }
+    },
+    "2027-10-18": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Pesta St. Lukas",
+      "readings": {
+        "reading_1": "2Tim 4:10-17b",
+        "psalm": "Mzm 145:10-11",
+        "reading_2": "Luk 10:1-9",
+        "gospel": "Kis 9:27-31"
+      }
+    },
+    "2027-10-19": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Yohanes de Brebeuf dan Isaac Jogues, Paulus dr Salib",
+      "readings": {
+        "reading_1": "Rm 5:12,15b,17-19,20b-21",
+        "psalm": "Mzm 40:7-8a,8b-9,10,17",
+        "reading_2": "Luk 12:35-38",
+        "gospel": "2Taw 35:20"
+      }
+    },
+    "2027-10-20": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 6:12-18",
+        "psalm": "Mzm 124:1-3,4-6,7-8",
+        "reading_2": "Luk 12:39-48",
+        "gospel": "Hab 1:1"
+      }
+    },
+    "2027-10-21": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 6:19-23",
+        "psalm": "Mzm 1:1-2,3,4,6",
+        "reading_2": "Luk 12:49-53",
+        "gospel": "Hab 2:5-20"
+      }
+    },
+    "2027-10-22": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Yohanes Paulus II,",
+      "readings": {
+        "reading_1": "Rm 7:18-25a",
+        "psalm": "Mzm 119:66,68,76,77,93",
+        "reading_2": "Luk 12:54-59",
+        "gospel": "Yer 22:10-30"
+      }
+    },
+    "2027-10-23": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Yohanes dr Kapestrano",
+      "readings": {
+        "reading_1": "Rm 8:1-11",
+        "psalm": "Mzm 24:1-2,3-4ab,5-6",
+        "reading_2": "Luk 13:1-9",
+        "gospel": "Yer 19:1-5,10"
+      }
+    },
+    "2027-10-24": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXX Hari Minggu Misi",
+      "readings": {
+        "reading_1": "Yer 31:7-9",
+        "psalm": "Mzm 126:1-2ab,2cd-3,4-5,6",
+        "reading_2": "Ibr 5:1-6",
+        "gospel": "Yer 23:9-17,21-29"
+      }
+    },
+    "2027-10-25": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 8:12-17",
+        "psalm": "Mzm 68:2,4,6-7ab,20-21",
+        "reading_2": "Luk 13:10-17",
+        "gospel": "Yer 25:15-17,27-38"
+      }
+    },
+    "2027-10-26": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 8:18-25",
+        "psalm": "Mzm 126:1-2ab,2cd-3,4-5,6",
+        "reading_2": "Luk 13:18-21",
+        "gospel": "Yer 36:1-10,21-32"
+      }
+    },
+    "2027-10-27": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 8:26-30",
+        "psalm": "Mzm 13:4-5,6",
+        "reading_2": "Luk 13:22-30",
+        "gospel": "Yer 24:1-10"
+      }
+    },
+    "2027-10-28": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Pesta St. Simon dan Yudas, Rasul",
+      "readings": {
+        "reading_1": "Ef 2:19-22",
+        "psalm": "Mzm 19:2-3",
+        "reading_2": "Luk 6:12-19",
+        "gospel": "1Kor 4:1-16"
+      }
+    },
+    "2027-10-29": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 9:1-5",
+        "psalm": "Mzm 147:12-13,14-15,19-20",
+        "reading_2": "Luk 14:1-6",
+        "gospel": "Yer 28:1-17"
+      }
+    },
+    "2027-10-30": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Rm 11:1-2a,11-12,25-29",
+        "psalm": "Mzm 94:12-13a,14-15, 17-18",
+        "reading_2": "Luk 14:1",
+        "gospel": "Yer 29:1-14"
+      }
+    },
+    "2027-10-31": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXXI",
+      "readings": {
+        "reading_1": "Ul 6:2-6",
+        "psalm": "Mzm 18:2-3a,3bc-4,47,51ab",
+        "reading_2": "Ibr 7:23-28",
+        "gospel": "2Raj 24:20b-25"
+      }
+    }
+  }
 }

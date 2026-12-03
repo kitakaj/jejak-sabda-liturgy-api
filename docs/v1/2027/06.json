@@ -2,6 +2,338 @@
   "year": 2027,
   "month": 6,
   "calendar": "ID-KWI",
-  "generated_at": "2026-12-03T05:43:13.538469+00:00",
-  "days": {}
+  "generated_at": "2026-12-03T07:41:46.271389+00:00",
+  "total_days": 30,
+  "days": {
+    "2027-06-01": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Peringatan Wajib St. Yustinus",
+      "readings": {
+        "reading_1": "Tob 2:9-14",
+        "psalm": "Mzm 112:1-2,7bc-8,9",
+        "reading_2": "Mrk 12:13-17",
+        "gospel": "Yak 3:1-12"
+      }
+    },
+    "2027-06-02": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Marselinus dan Petrus",
+      "readings": {
+        "reading_1": "Tob 3:1-11a,16-17a",
+        "psalm": "Mzm 25:2-4a,4b-5ab,6-7bc,8-9",
+        "reading_2": "Mrk 12:18-27",
+        "gospel": "Yak 3:13-18"
+      }
+    },
+    "2027-06-03": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Peringatan Wajib St. Karolus Lwanga",
+      "readings": {
+        "reading_1": "Tob 6:10-11",
+        "psalm": "Mzm 128:1-2,3,4-5",
+        "reading_2": "Mrk 12:28b-34",
+        "gospel": "Yak 4:1-12"
+      }
+    },
+    "2027-06-04": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "HARI RAYA HATI YESUS YANG MAHAKUDUS",
+      "readings": {
+        "reading_1": "Hos 11:1,3-4,8c-9",
+        "psalm": "Yes 12:2-3,4bcd,5-6",
+        "reading_2": "Ef 3:8-12,14-19",
+        "gospel": "Rm 8:28-39"
+      }
+    },
+    "2027-06-05": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib Hati Tak Bernoda SP Maria Hari Sabtu Imam.",
+      "readings": {
+        "reading_1": "Yes 61:9-11",
+        "psalm": "1Sam 2:1,4-5,6-7",
+        "reading_2": "Luk 2:41-51",
+        "gospel": "Yak 5:12-20"
+      }
+    },
+    "2027-06-06": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa X",
+      "readings": {
+        "reading_1": "Kej 3:9-15",
+        "psalm": "Mzm 130:1-2,3-4ab,4c-6,7-8",
+        "reading_2": "2Kor 4:13-5",
+        "gospel": "Sir 46:1-10"
+      }
+    },
+    "2027-06-07": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 34:2-3,4-5,6-7,8-9",
+        "psalm": "Mat 5:1-12",
+        "reading_2": null,
+        "gospel": "Yos 1:1-18"
+      }
+    },
+    "2027-06-08": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 119:129,130,131,132,133,135",
+        "psalm": "Mat 5:13-16",
+        "reading_2": null,
+        "gospel": "Yos 2:1-24"
+      }
+    },
+    "2027-06-09": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Efrem",
+      "readings": {
+        "reading_1": "Mzm 99:5, 6, 7, 8, 9",
+        "psalm": "Mat 5:17-19",
+        "reading_2": null,
+        "gospel": "Yos 3:1-17"
+      }
+    },
+    "2027-06-10": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "2Kor 3:15-4",
+        "psalm": "Mzm 85:9ab-10, 11-12, 13-14",
+        "reading_2": "Mat 5:20-26",
+        "gospel": "Yos 5:13"
+      }
+    },
+    "2027-06-11": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Peringatan Wajib St. Barnabas Rasul",
+      "readings": {
+        "reading_1": "Kis 11:21b-26",
+        "psalm": "Mzm 98:1, 2-3ab, 3c-4,5-6",
+        "reading_2": "Mat 10:7-13",
+        "gospel": "Yos 7:4-26"
+      }
+    },
+    "2027-06-12": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 103:1-2,3-4,8-9,11-12",
+        "psalm": "Mat 5:33-37",
+        "reading_2": null,
+        "gospel": "Yos 10:1-15"
+      }
+    },
+    "2027-06-13": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XI",
+      "readings": {
+        "reading_1": "Yeh 17:22-24",
+        "psalm": "Mzm 92:2-3,13-14,15-16",
+        "reading_2": "2Kor 5:6-10",
+        "gospel": "Yos 24:1-7,13-28"
+      }
+    },
+    "2027-06-14": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 98:1,2-3ab,3cd-4",
+        "psalm": "Mat 5:38-42",
+        "reading_2": null,
+        "gospel": "Hak 2:6- 3"
+      }
+    },
+    "2027-06-15": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 146:2,5-6,7,8-9a",
+        "psalm": "Mat 5:43-48",
+        "reading_2": null,
+        "gospel": "Hak 4:1-24"
+      }
+    },
+    "2027-06-16": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 112:1-2,3-4,9",
+        "psalm": "Mat 6:1-6,16-18",
+        "reading_2": null,
+        "gospel": "Hak 6:1-6"
+      }
+    },
+    "2027-06-17": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Mzm 111:1-2,3-4,7-8",
+        "psalm": "Mat 6:7-15",
+        "reading_2": null,
+        "gospel": "Hak 7:1-8"
+      }
+    },
+    "2027-06-18": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "2Kor 11:18,21b-30",
+        "psalm": "Mzm 34:2-3,4-5,6-7",
+        "reading_2": "Mat 6:19-23",
+        "gospel": "Hak 8:22-32"
+      }
+    },
+    "2027-06-19": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Romualdus",
+      "readings": {
+        "reading_1": "Mzm 34:8-9,10-11,12-13",
+        "psalm": "Mat 6:24-34",
+        "reading_2": null,
+        "gospel": "Hak 11:1-9,29-40"
+      }
+    },
+    "2027-06-20": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XII",
+      "readings": {
+        "reading_1": "Ayb 38:1",
+        "psalm": "Mzm 107:23-24,25-26,28-29,30-31",
+        "reading_2": "2Kor 5:14-17",
+        "gospel": "Hak 13:1-25"
+      }
+    },
+    "2027-06-21": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib St. Aloisius Gonzaga",
+      "readings": {
+        "reading_1": "Kej 12:1-9",
+        "psalm": "Mzm 33:12-13,18-19,20,22",
+        "reading_2": "Mat 7:1-5",
+        "gospel": "Hak 16:4-6,16-31"
+      }
+    },
+    "2027-06-22": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Paulinus Nola, Yohanes Fisher, Thomas More",
+      "readings": {
+        "reading_1": "Kej 13:2,5-18",
+        "psalm": "Mzm 15:2-3ab,3cd-4ab,5",
+        "reading_2": "Mat 7:6",
+        "gospel": "1Sam 1:1-19"
+      }
+    },
+    "2027-06-23": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Kej 15:1-12,17-18",
+        "psalm": "Mzm 105:1-2,3-4,6-7,8-9",
+        "reading_2": "Mat 7:15-20",
+        "gospel": "Luk 1:5-17"
+      }
+    },
+    "2027-06-24": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "HARI RAYA KELAHIRAN St. YOHANES PEMBAPTIS",
+      "readings": {
+        "reading_1": "Yes 49:1-6",
+        "psalm": "Mzm 139:1-3,13-14ab,14c-15",
+        "reading_2": "Kis 13:22-26",
+        "gospel": "Yer 1:4-10"
+      }
+    },
+    "2027-06-25": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Kej 17:1,9-10,15-22",
+        "psalm": "Mzm 128:1-2,3,4-5",
+        "reading_2": "Mat 8:1-4",
+        "gospel": "1Sam 3:1-21"
+      }
+    },
+    "2027-06-26": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari biasa",
+      "readings": {
+        "reading_1": "Kej 18:1-15",
+        "psalm": "Luk 1:46-47,48-49,50,53,54-55",
+        "reading_2": "Mat 8:5-17",
+        "gospel": "1Sam 4:1-18"
+      }
+    },
+    "2027-06-27": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XIII",
+      "readings": {
+        "reading_1": "Keb 1:13-15",
+        "psalm": "Mzm 30:2,4,5-6,11,12a,13b",
+        "reading_2": "2Kor 8:7,9,13-15",
+        "gospel": "1Sam 5:1"
+      }
+    },
+    "2027-06-28": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Peringatan Wajib St.Ireneus",
+      "readings": {
+        "reading_1": "Kej 18:16-33",
+        "psalm": "Mzm 103:1-2,3-4,8-9,10-11",
+        "reading_2": "Mat 8:18-22",
+        "gospel": "Yoh 21:15-19"
+      }
+    },
+    "2027-06-29": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "HARI RAYA St. PETRUS dan St. PAULUS Rasul",
+      "readings": {
+        "reading_1": "Kis 12:1-11",
+        "psalm": "Mzm 34:2-3,4-5,6-7,8-9",
+        "reading_2": "2Tim 4:6-8,17-18",
+        "gospel": "Gal 1:15-2"
+      }
+    },
+    "2027-06-30": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Martir Pertama di Roma",
+      "readings": {
+        "reading_1": "Kej 21:5,8-20",
+        "psalm": "Mzm 34:7-8,10-11,12-13",
+        "reading_2": "Mat 8:28-34",
+        "gospel": "1Sam 11:1-15"
+      }
+    }
+  }
 }

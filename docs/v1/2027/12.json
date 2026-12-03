@@ -2,6 +2,349 @@
   "year": 2027,
   "month": 12,
   "calendar": "ID-KWI",
-  "generated_at": "2026-12-03T05:43:13.538469+00:00",
-  "days": {}
+  "generated_at": "2026-12-03T07:41:46.271389+00:00",
+  "total_days": 31,
+  "days": {
+    "2027-12-01": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Peringatan Wajib Beato Dionisius dan Redemptus",
+      "readings": {
+        "reading_1": "Yes 25:6-10a",
+        "psalm": "Mzm 23:1-3a",
+        "reading_2": "Mat 15:29-37",
+        "gospel": "Yes 5:1-7"
+      }
+    },
+    "2027-12-02": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Pekan I Adven",
+      "readings": {
+        "reading_1": "Yes 26:1-6",
+        "psalm": "Mzm 118:1",
+        "reading_2": "Mat 7:21",
+        "gospel": "Yes 16:1-5"
+      }
+    },
+    "2027-12-03": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Pesta St. Fransiskus Xaverius",
+      "readings": {
+        "reading_1": "1Kor 9:16-19",
+        "psalm": "Mzm 117:1",
+        "reading_2": "Mrk 16:15-20",
+        "gospel": "Kis 20:17-36"
+      }
+    },
+    "2027-12-04": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Yohanes dr Damsyik",
+      "readings": {
+        "reading_1": "Yes 30:19-21",
+        "psalm": "Mzm 147:1-2",
+        "reading_2": "Mat 9:35-10",
+        "gospel": "Yes 21:6-12"
+      }
+    },
+    "2027-12-05": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "HARI MINGGU ADVEN II",
+      "readings": {
+        "reading_1": "Bar 5:1-9",
+        "psalm": "Mzm 126:1-2ab,2cd-3,4-5",
+        "reading_2": "Flp 1:4-6,8-11",
+        "gospel": "Yes 22:8b-23"
+      }
+    },
+    "2027-12-06": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Nikolaus",
+      "readings": {
+        "reading_1": "Yes 35:1-10",
+        "psalm": "Mzm 85:9ab-10",
+        "reading_2": "Luk 5:17-26",
+        "gospel": "Yes 24:1-18a"
+      }
+    },
+    "2027-12-07": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib St. Ambrosius",
+      "readings": {
+        "reading_1": "Yes 40:1-11",
+        "psalm": "Mzm 96:1-2",
+        "reading_2": "Mat 18:12-14",
+        "gospel": "Yes 24:18b-25"
+      }
+    },
+    "2027-12-08": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "HARI RAYA SANTA PERAWAN MARIA DIKANDUNG TANPA DOSA",
+      "readings": {
+        "reading_1": "Kej 3:9-15",
+        "psalm": "Mzm 98:1",
+        "reading_2": "Ef 1:3-6",
+        "gospel": "Rm 5:12-21"
+      }
+    },
+    "2027-12-09": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Yohanes Didaci Cuauhtlatoatzin",
+      "readings": {
+        "reading_1": "Yes 41:13-20",
+        "psalm": "Mzm 145:1",
+        "reading_2": "Mat 11:11-15",
+        "gospel": "Yes 26:7-21"
+      }
+    },
+    "2027-12-10": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Santa Perawan Maria dr Loreto",
+      "readings": {
+        "reading_1": "Yes 48:17-19",
+        "psalm": "Mzm 1:1-2",
+        "reading_2": "Mat 11:16-19",
+        "gospel": "Yes 27:1-13"
+      }
+    },
+    "2027-12-11": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Damasus I",
+      "readings": {
+        "reading_1": "Sir 48:1-4",
+        "psalm": "Mzm 80:2ac",
+        "reading_2": "Mat 17:10-13",
+        "gospel": "Yes 29:1-8"
+      }
+    },
+    "2027-12-12": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "HARI MINGGU ADVEN III",
+      "readings": {
+        "reading_1": "Zef 3:14-18a",
+        "psalm": "Yes 12:2-3,4bcd,5-6",
+        "reading_2": "Flp 4:4-7",
+        "gospel": "Yes 29:13-24"
+      }
+    },
+    "2027-12-13": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Peringatan Wajib St. Lusia",
+      "readings": {
+        "reading_1": "Bil 24:2-7",
+        "psalm": "Mzm 25:4bc-5ab",
+        "reading_2": "Mat 21:23-27",
+        "gospel": "Yes 30:18-26"
+      }
+    },
+    "2027-12-14": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib St. Yohanes dr Salib",
+      "readings": {
+        "reading_1": "Zef 3:1-2",
+        "psalm": "Mzm 34:2-3",
+        "reading_2": "Mat 21:28-32",
+        "gospel": "Yes 30:27-33"
+      }
+    },
+    "2027-12-15": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Pekan III Adven",
+      "readings": {
+        "reading_1": "Yes 45:6b-8",
+        "psalm": "Mzm 85:9ab-10",
+        "reading_2": "Luk 7:19-23",
+        "gospel": "Yes 31:1-3"
+      }
+    },
+    "2027-12-16": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Pekan III Adven",
+      "readings": {
+        "reading_1": "Yes 54:1-10",
+        "psalm": "Mzm 30:2",
+        "reading_2": "Luk 7:24-30",
+        "gospel": "Yes 32:15-33"
+      }
+    },
+    "2027-12-17": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Khusus Adven",
+      "readings": {
+        "reading_1": "Kej 49:2,8-10",
+        "psalm": "Mzm 72:1-2,3-4ab,7-8,17",
+        "reading_2": "Mat 1:1-17",
+        "gospel": "Yes 45:1-13"
+      }
+    },
+    "2027-12-18": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Khusus Adven",
+      "readings": {
+        "reading_1": "Yer 23:5-8",
+        "psalm": "Mzm 72:2,12-13,18-19",
+        "reading_2": "Mat 1:18-24",
+        "gospel": "Yes 46:1-13"
+      }
+    },
+    "2027-12-19": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "HARI MINGGU ADVEN IV",
+      "readings": {
+        "reading_1": "Mi 5:1-4a",
+        "psalm": "Mzm 80:2ac,3b,15-16,18-19",
+        "reading_2": "Ibr 10:5-10",
+        "gospel": "Yes 47:1-15"
+      }
+    },
+    "2027-12-20": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Khusus Adven",
+      "readings": {
+        "reading_1": "Yes 7:10-14",
+        "psalm": "Mzm 24:1-2",
+        "reading_2": "Luk 1:26-38",
+        "gospel": "Yes 48:1-11"
+      }
+    },
+    "2027-12-21": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Petrus Kanisius",
+      "readings": {
+        "reading_1": "Kid 2:8-14",
+        "psalm": "Zef 3:14-18a",
+        "reading_2": "Mzm 33:2-3,11-12,20-21",
+        "gospel": "Yes 48:12-21"
+      }
+    },
+    "2027-12-22": {
+      "season": "Adven",
+      "color": "Ungu",
+      "celebration": "Hari Biasa Khusus Adven",
+      "readings": {
+        "reading_1": "1Sam 1:24-28",
+        "psalm": "1Sam 2:1,4-5,6-7,8abcd",
+        "reading_2": "Luk 1:46-56",
+        "gospel": "Yes 49:14-50"
+      }
+    },
+    "2027-12-23": {
+      "season": "Adven/Prapaskah",
+      "color": "Ungu",
+      "celebration": "Yohanes dr Kety",
+      "readings": {
+        "reading_1": "Mal 3:1-4",
+        "psalm": "Mzm 25:4bc-5ab,8-9,10,14",
+        "reading_2": "Luk 1:57-66",
+        "gospel": "Yes 51:1-11"
+      }
+    },
+    "2027-12-24": {
+      "season": "Adven",
+      "color": "Putih",
+      "celebration": "Hari Biasa Khusus Adven",
+      "readings": {
+        "reading_1": "2Sam 7:1-5, 8b-12,16",
+        "psalm": "Mzm 89:2-3,4-5,27,29",
+        "reading_2": "Luk 1:67-79",
+        "gospel": "Mat 1:18-25"
+      }
+    },
+    "2027-12-25": {
+      "season": "Natal",
+      "color": "Putih",
+      "celebration": "HARI RAYA NATAL",
+      "readings": {
+        "reading_1": "Yes 9:1-6",
+        "psalm": "Mzm 96:1-2a,2b-3,11-12,13",
+        "reading_2": "Tit 2:11-14",
+        "gospel": "Yes 11:1-10"
+      }
+    },
+    "2027-12-26": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Pesta Keluarga Kudus, Yesus, Maria, Yusuf",
+      "readings": {
+        "reading_1": "1Sam 1:20-22,24-28",
+        "psalm": "Mzm 84:2-3,5-6,9-10",
+        "reading_2": "1Yoh 3:1-2,21-24",
+        "gospel": "Luk 2:41-52"
+      }
+    },
+    "2027-12-27": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Pesta St. Yohanes, Rasul",
+      "readings": {
+        "reading_1": "1Yoh 1:1-4",
+        "psalm": "Mzm 97:1-2,5-6,11-12",
+        "reading_2": "Yoh 20:2-8",
+        "gospel": "1Yoh 1:1 - 2"
+      }
+    },
+    "2027-12-28": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Pesta Kanak-kanak Suci",
+      "readings": {
+        "reading_1": "1Yoh 1:5 - 2",
+        "psalm": "Mzm 124:2-3,4-5,7b-8",
+        "reading_2": "Mat 2:13-18",
+        "gospel": "Kel 1:8-16"
+      }
+    },
+    "2027-12-29": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Tomas Becket",
+      "readings": {
+        "reading_1": "1Yoh 2:3-11",
+        "psalm": "Mzm 96:1-2a,2b-3,5b-6",
+        "reading_2": "Luk 2:22-35",
+        "gospel": "Kid 1:1-8"
+      }
+    },
+    "2027-12-30": {
+      "season": "Natal",
+      "color": "Putih",
+      "celebration": "Hari Keenam dalam Oktaf Natal",
+      "readings": {
+        "reading_1": "1Yoh 2:12-17",
+        "psalm": "Mzm 96:7-8a,8b-9,10",
+        "reading_2": "Luk 2:36-40",
+        "gospel": "Kid 1:12-2"
+      }
+    },
+    "2027-12-31": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Silvester I",
+      "readings": {
+        "reading_1": "1Yoh 2:18-21",
+        "psalm": "Mzm 96:1-2,11-12,13",
+        "reading_2": "Yoh 1:1-18",
+        "gospel": "Kid 2:8-3"
+      }
+    }
+  }
 }

@@ -2,6 +2,349 @@
   "year": 2026,
   "month": 5,
   "calendar": "ID-KWI",
-  "generated_at": "2026-12-03T05:56:52.106656+00:00",
-  "days": {}
+  "generated_at": "2026-12-03T07:41:45.731464+00:00",
+  "total_days": 31,
+  "days": {
+    "2026-05-01": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "St. Yusuf Pekerja",
+      "readings": {
+        "reading_1": "Kis 13:26-33",
+        "psalm": "Mzm 2:6-7",
+        "reading_2": "Yoh 14:1-6",
+        "gospel": "Kis 15:5-35"
+      }
+    },
+    "2026-05-02": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Perayaan Wajib St. Atanasius Hari Sabtu Imam",
+      "readings": {
+        "reading_1": "Kis 13:44-52",
+        "psalm": "Mzm 98:1",
+        "reading_2": "Yoh 14:7-14",
+        "gospel": "Kis 15:36-16"
+      }
+    },
+    "2026-05-03": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "HARI MINGGU PASKAH V",
+      "readings": {
+        "reading_1": "Kis 6:1-7",
+        "psalm": "Mzm 33:1-2,4-5,18-19",
+        "reading_2": "1Ptr 2:4-9",
+        "gospel": "Kis 16:16-40"
+      }
+    },
+    "2026-05-04": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan V Paskah",
+      "readings": {
+        "reading_1": "Kis 14:5-18",
+        "psalm": "Mzm 115:1-2",
+        "reading_2": "Yoh 14:21-26",
+        "gospel": "Kis 17:1-18"
+      }
+    },
+    "2026-05-05": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan V Paskah",
+      "readings": {
+        "reading_1": "Kis 14:19-28",
+        "psalm": "Mzm 145:10-11",
+        "reading_2": "Yoh 14:27-31a",
+        "gospel": "Kis 17:19-34"
+      }
+    },
+    "2026-05-06": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan V Paskah",
+      "readings": {
+        "reading_1": "Kis 15:1-6",
+        "psalm": "Mzm 122:1-2",
+        "reading_2": "Yoh 15:1-8",
+        "gospel": "Kis 18:1-28"
+      }
+    },
+    "2026-05-07": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan V Paskah",
+      "readings": {
+        "reading_1": "Kis 15:7-21",
+        "psalm": "Mzm 96:1-2a",
+        "reading_2": "Yoh 15:9-11",
+        "gospel": "Kis 19:1-20"
+      }
+    },
+    "2026-05-08": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan V Paskah",
+      "readings": {
+        "reading_1": "Kis 15:22-31",
+        "psalm": "Mzm 57:8-9",
+        "reading_2": "Yoh 15:12-17",
+        "gospel": "Kis 19:21-40"
+      }
+    },
+    "2026-05-09": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan V Paskah",
+      "readings": {
+        "reading_1": "Kis 16:1-10",
+        "psalm": "Mzm 100:1-2",
+        "reading_2": "Yoh 15:18-21",
+        "gospel": "Kis 20:1-16"
+      }
+    },
+    "2026-05-10": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "HARI MINGGU PASKAH VI",
+      "readings": {
+        "reading_1": "Kis 8:5-8,14-17",
+        "psalm": "Mzm 66:1-3a,4-5,6-7a,16,20",
+        "reading_2": "1Ptr 3:15-18",
+        "gospel": "Kis 20:17-38"
+      }
+    },
+    "2026-05-11": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan VI Paskah",
+      "readings": {
+        "reading_1": "Kis 16:11-15",
+        "psalm": "Mzm 149:1-2",
+        "reading_2": "Yoh 15:26-16",
+        "gospel": "Kis 21:1-26"
+      }
+    },
+    "2026-05-12": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "St. Nereus dan Akhilleus, St Pankrasius",
+      "readings": {
+        "reading_1": "Kis 16:22-34",
+        "psalm": "Mzm 138:1-2a",
+        "reading_2": "Yoh 16:5-11",
+        "gospel": "Kis 21:27-39"
+      }
+    },
+    "2026-05-13": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Santa Perawan Maria dr Fatima",
+      "readings": {
+        "reading_1": "Kis 17:15",
+        "psalm": "Mzm 148:1-2",
+        "reading_2": "Yoh 16:12-15",
+        "gospel": "Kis 21:40-22"
+      }
+    },
+    "2026-05-14": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "HARI RAYA KENAIKAN TUHAN",
+      "readings": {
+        "reading_1": "Kis 1:1-11",
+        "psalm": "Mzm 47:2-3,6-7,8-9",
+        "reading_2": "Ef 1:17-23",
+        "gospel": "Ef 4:1-24"
+      }
+    },
+    "2026-05-15": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan VI Paskah",
+      "readings": {
+        "reading_1": null,
+        "psalm": null,
+        "reading_2": null,
+        "gospel": null
+      }
+    },
+    "2026-05-16": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan VI Paskah",
+      "readings": {
+        "reading_1": null,
+        "psalm": null,
+        "reading_2": null,
+        "gospel": null
+      }
+    },
+    "2026-05-17": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "HARI MINGGU PASKAH VII Hari Minggu Komunikasi Sedunia",
+      "readings": {
+        "reading_1": "Kis 1:12-14",
+        "psalm": "Mzm 27:1,4,7-8a",
+        "reading_2": "1Ptr 4:13-16",
+        "gospel": "Kis 24:1-6"
+      }
+    },
+    "2026-05-18": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "St. Yohanes I",
+      "readings": {
+        "reading_1": "Kis 19:1-8",
+        "psalm": "Mzm 68:2-3",
+        "reading_2": "Yoh 16:29-33",
+        "gospel": "Kis 25:1-27"
+      }
+    },
+    "2026-05-19": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan VII Paskah",
+      "readings": {
+        "reading_1": "Kis 20:17-27",
+        "psalm": "Mzm 68:10-11",
+        "reading_2": "Yoh 17:1-11a",
+        "gospel": "Kis 26:1-32"
+      }
+    },
+    "2026-05-20": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "St. Bernardinus dr Siena",
+      "readings": {
+        "reading_1": "Kis 20:28-38",
+        "psalm": "Mzm 68:29-30",
+        "reading_2": "Yoh 17:11b-19",
+        "gospel": "Kis 27:1-20"
+      }
+    },
+    "2026-05-21": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "St. Kristoforus dr Magallan",
+      "readings": {
+        "reading_1": "Kis 22:30",
+        "psalm": "Mzm 16:1-2a",
+        "reading_2": "Yoh 17:20-26",
+        "gospel": "Kis 27:21-44"
+      }
+    },
+    "2026-05-22": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "St. Rita dr Cascia",
+      "readings": {
+        "reading_1": "Kis 22:30",
+        "psalm": "Mzm 16:1-2a",
+        "reading_2": "Yoh 17:20-26",
+        "gospel": "Kis 27:21-44"
+      }
+    },
+    "2026-05-23": {
+      "season": "Paskah",
+      "color": "Putih",
+      "celebration": "Hari Biasa Pekan VII Paskah",
+      "readings": {
+        "reading_1": "Kis 28:16-20",
+        "psalm": "Mzm 11:4",
+        "reading_2": "Yoh 21:20-25",
+        "gospel": "Yoh 7:37-39"
+      }
+    },
+    "2026-05-24": {
+      "season": "Paskah",
+      "color": "Merah",
+      "celebration": "HARI RAYA PENTAKOSTA",
+      "readings": {
+        "reading_1": "Kis 2:1-11",
+        "psalm": "Mzm 104:1ab,24ac,29c-30,31,34",
+        "reading_2": "1Kor 12:3b-7,12-13",
+        "gospel": "Rm 8:5-27"
+      }
+    },
+    "2026-05-25": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Perayaan Wajib SP Maria Bunda Gereja",
+      "readings": {
+        "reading_1": "Kej 3:9-15, 20",
+        "psalm": "Kis 1:12-14",
+        "reading_2": "Mzm 87:1-2,3,5,6-7",
+        "gospel": "2Kor 8:1-24"
+      }
+    },
+    "2026-05-26": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Perayaan Wajib St. Filipus Neri",
+      "readings": {
+        "reading_1": "1Ptr 1:10-16",
+        "psalm": "Mzm 98:1",
+        "reading_2": "Mrk 10:28-31",
+        "gospel": "2Kor 9:1-15"
+      }
+    },
+    "2026-05-27": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Agustinus dr Canterbury",
+      "readings": {
+        "reading_1": "1Ptr 1:18-25",
+        "psalm": "Mzm 147:12-13",
+        "reading_2": "Mrk 10:32-45",
+        "gospel": "2Kor 10:1-11"
+      }
+    },
+    "2026-05-28": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Ptr 2:2-5",
+        "psalm": "Mzm 100:2",
+        "reading_2": "Mrk 10:46-52",
+        "gospel": "2Kor 11:7-29"
+      }
+    },
+    "2026-05-29": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Paulus VI",
+      "readings": {
+        "reading_1": "1Ptr 4:7-13",
+        "psalm": "Mzm 96:10",
+        "reading_2": "Mrk 11:11-26",
+        "gospel": "2Kor 11:30-12"
+      }
+    },
+    "2026-05-30": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "Yud 17:20b-25",
+        "psalm": "Mzm 63:2",
+        "reading_2": "Mrk 11:27-33",
+        "gospel": "2Kor 12:14-13"
+      }
+    },
+    "2026-05-31": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "HARI RAYA TRITUNGGAL MAHAKUDUS",
+      "readings": {
+        "reading_1": "Kel 34:4b-6,8-9",
+        "psalm": "Dan 3:52,53,54,55,56",
+        "reading_2": "2Kor 13:11-13",
+        "gospel": "1Kor 2:1-16"
+      }
+    }
+  }
 }

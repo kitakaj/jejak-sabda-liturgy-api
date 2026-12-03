@@ -2,6 +2,338 @@
   "year": 2026,
   "month": 9,
   "calendar": "ID-KWI",
-  "generated_at": "2026-12-03T05:43:01.121943+00:00",
-  "days": {}
+  "generated_at": "2026-12-03T07:41:45.731464+00:00",
+  "total_days": 30,
+  "days": {
+    "2026-09-01": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 2:10b-16",
+        "psalm": "Mzm 145:8-9",
+        "reading_2": "Luk 4:31-37",
+        "gospel": "1Tim 6:11-21"
+      }
+    },
+    "2026-09-02": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 3:1-9",
+        "psalm": "Mzm 33:12-13",
+        "reading_2": "Luk 4:38-44",
+        "gospel": "2Tim 1:1-18"
+      }
+    },
+    "2026-09-03": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Peringatan Wajib St. Gregorius Agung",
+      "readings": {
+        "reading_1": "1Kor 3:18-23",
+        "psalm": "Mzm 24:1-2",
+        "reading_2": "Luk 5:1-11",
+        "gospel": "2Tim 2:1-21"
+      }
+    },
+    "2026-09-04": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 4:1-5",
+        "psalm": "Mzm 37:3-4",
+        "reading_2": "Luk 5:33-39",
+        "gospel": "2Tim 2:22-3"
+      }
+    },
+    "2026-09-05": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Teresa dr Kalkuta Hari Sabtu Imam",
+      "readings": {
+        "reading_1": "1Kor 4:6b-15",
+        "psalm": "Mzm 145:17-18",
+        "reading_2": "Luk 6:1-5",
+        "gospel": "2Tim 4:1-22"
+      }
+    },
+    "2026-09-06": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXIII Hari Minggu Kitab Suci Nasional",
+      "readings": {
+        "reading_1": "Yeh 33:7-9",
+        "psalm": "Mzm 95:1-2,6-7,8-9",
+        "reading_2": "Rm 13:8-10",
+        "gospel": "2Ptr 1:1-11"
+      }
+    },
+    "2026-09-07": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 5:1-8",
+        "psalm": "Mzm 5:5-6",
+        "reading_2": "Luk 6:6-11",
+        "gospel": "2Ptr 1:12-21"
+      }
+    },
+    "2026-09-08": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Pesta Kelahiran Santa Perawan Maria",
+      "readings": {
+        "reading_1": "Mi 5:1-4a",
+        "psalm": "Rm 8:28-30",
+        "reading_2": "Mzm 13:6ab",
+        "gospel": "Sir 24:2-12"
+      }
+    },
+    "2026-09-09": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Petrus Klaver",
+      "readings": {
+        "reading_1": "1Kor 7:25-31",
+        "psalm": "Mzm 45:11-12",
+        "reading_2": "Luk 6:20-26",
+        "gospel": "2Ptr 2:9-22"
+      }
+    },
+    "2026-09-10": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 8:1b-7",
+        "psalm": "Mzm 139:1-3",
+        "reading_2": "Luk 6:27-38",
+        "gospel": "2Ptr 3:1-10"
+      }
+    },
+    "2026-09-11": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 9:16-19",
+        "psalm": "Mzm 84:3",
+        "reading_2": "Luk 6:39-42",
+        "gospel": "2Ptr 3:11-18"
+      }
+    },
+    "2026-09-12": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Nama Tersuci Maria",
+      "readings": {
+        "reading_1": "1Kor 10:14-22a",
+        "psalm": "Mzm 116:12-13",
+        "reading_2": null,
+        "gospel": "Luk 6:43-49"
+      }
+    },
+    "2026-09-13": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXIV",
+      "readings": {
+        "reading_1": "Sir 27:33-28",
+        "psalm": "Mzm 103:1-2,3-4,9-10,11-12",
+        "reading_2": "Rm 14:7-9",
+        "gospel": "Est 1:1-3"
+      }
+    },
+    "2026-09-14": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Pesta Pemuliaan Salib Suci",
+      "readings": {
+        "reading_1": "Bil 21:4-9",
+        "psalm": "Flp 2:6-11",
+        "reading_2": "Mzm 78:1-2",
+        "gospel": "Gal 2:19-3"
+      }
+    },
+    "2026-09-15": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Perayaan Wajib SP Maria Berdukacita",
+      "readings": {
+        "reading_1": "Ibr 5:7-9",
+        "psalm": "Mzm 31:2-3a,3b-4,5-6,15-16,20",
+        "reading_2": "Yoh 19:25-27",
+        "gospel": "Est 4:1-16"
+      }
+    },
+    "2026-09-16": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Perayaan Wajib St. Kornelius, St. Siprianus",
+      "readings": {
+        "reading_1": "1Kor 12:31-13",
+        "psalm": "Mzm 33:2-3",
+        "reading_2": "Luk 7:31-35",
+        "gospel": "Est 14:1-19"
+      }
+    },
+    "2026-09-17": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Robertus Bellarminus, St. Hildegardis dr Bingen",
+      "readings": {
+        "reading_1": "1Kor 15:1-11",
+        "psalm": "Mzm 118:1-2",
+        "reading_2": "Luk 7:36-50",
+        "gospel": "Est 5:1-14"
+      }
+    },
+    "2026-09-18": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "1Kor 15:12-20",
+        "psalm": "Mzm 17:1",
+        "reading_2": "Luk 8:1-3",
+        "gospel": "Bar 1:14-2"
+      }
+    },
+    "2026-09-19": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Yanuarius",
+      "readings": {
+        "reading_1": "1Kor 15:35-37",
+        "psalm": "Mzm 56:10",
+        "reading_2": "Luk 8:4-15",
+        "gospel": "Bar 3:9-15"
+      }
+    },
+    "2026-09-20": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXV",
+      "readings": {
+        "reading_1": "Yes 55:6-9",
+        "psalm": "Mzm 145:2-3,8-9,17-18",
+        "reading_2": "Flp 1:20c-24,27a",
+        "gospel": "Tob 1:1-22"
+      }
+    },
+    "2026-09-21": {
+      "season": "Masa Biasa",
+      "color": "Merah",
+      "celebration": "Pesta St. Matius, Penginjil",
+      "readings": {
+        "reading_1": "Ef 4:1-7,11-13",
+        "psalm": "Mzm 19:2-3,4-5",
+        "reading_2": "Mat 9:9-13",
+        "gospel": "Ef 4:1-16"
+      }
+    },
+    "2026-09-22": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "Ams 21:1-6",
+        "psalm": "Mzm 119:1",
+        "reading_2": "Luk 8:19-21",
+        "gospel": "Tob 3:7-17"
+      }
+    },
+    "2026-09-23": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Perayaan Wajib St. Pius dr Pietrelcina - Padre Pio",
+      "readings": {
+        "reading_1": "Ams 30:5-9",
+        "psalm": "Mzm 119:29",
+        "reading_2": "Luk 9:1-6",
+        "gospel": "Tob 4:1-5"
+      }
+    },
+    "2026-09-24": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "Pkh 1:2-11",
+        "psalm": "Mzm 90:3-4",
+        "reading_2": "Luk 9:7-9",
+        "gospel": "Tob 6:1-17"
+      }
+    },
+    "2026-09-25": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Biasa",
+      "readings": {
+        "reading_1": "Pkh 3:1-11",
+        "psalm": "Mzm 144:1a",
+        "reading_2": "Luk 9:18-22",
+        "gospel": "Tob 7:1"
+      }
+    },
+    "2026-09-26": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Kosmas dan Damianus",
+      "readings": {
+        "reading_1": "Pkh 11:9-12",
+        "psalm": "Mzm 90:3-4",
+        "reading_2": "Luk 9:43b-45",
+        "gospel": "Tob 10:7c-11"
+      }
+    },
+    "2026-09-27": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "Hari Minggu Biasa XXVI",
+      "readings": {
+        "reading_1": "Yeh 18:25-28",
+        "psalm": "Mzm 25:4bc-5,6-7,8-9",
+        "reading_2": "Flp 2:1-11",
+        "gospel": "Ydt 2:1-6"
+      }
+    },
+    "2026-09-28": {
+      "season": "Masa Biasa",
+      "color": "Hijau",
+      "celebration": "St. Wenseslaus, St. Laurensius Ruiz, dkk",
+      "readings": {
+        "reading_1": "Ayb 1:6-22",
+        "psalm": "Mzm 17:1",
+        "reading_2": "Luk 9:46-50",
+        "gospel": "Ydt 5:1-21"
+      }
+    },
+    "2026-09-29": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Pesta St. Mikael, Gabriel, dan Rafael, Malaikat Agung",
+      "readings": {
+        "reading_1": "Dan 7:9-10",
+        "psalm": "Why 12:7-12a",
+        "reading_2": "Mzm 138:1-2a",
+        "gospel": "Why 12:1-18"
+      }
+    },
+    "2026-09-30": {
+      "season": "Masa Biasa",
+      "color": "Putih",
+      "celebration": "Perayaan Wajib St. Hieronimus",
+      "readings": {
+        "reading_1": "Ayb 9:1-12",
+        "psalm": "Mzm 88:10bc-11",
+        "reading_2": "Luk 9:57-62",
+        "gospel": "Ydt 8:1a"
+      }
+    }
+  }
 }
