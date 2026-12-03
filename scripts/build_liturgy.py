@@ -83,42 +83,54 @@ def normalize_color(raw_color: str) -> str:
 
 
 def fetch_month_schedule(year: int, month: int) -> dict[str, dict]:
-    """
-    Mengambil halaman kalender liturgi bulanan Indonesia dan mem-parsing setiap tanggal.
-    Sesuaikan selektor HTML bila struktur sumber diperbarui.
-    """
     url = f"https://www.imankatolik.or.id/kalender.php?b={month}&t={year}"
-    headers = {"User-Agent": "JejakSabda-LiturgyBot/1.0"}
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+            "AppleWebKit/537.36 (KHTML, like Gecko) "
+            "Chrome/124.0.0.0 Safari/537.36"
+        )
+    }
     resp = requests.get(url, headers=headers, timeout=25)
     resp.raise_for_status()
+
+    # Gunakan encoding yang terdeteksi jika iso-8859-1 / tidak jelas
+    if not resp.encoding or resp.encoding.lower() == "iso-8859-1":
+        resp.encoding = resp.apparent_encoding or "iso-8859-1"
 
     soup = BeautifulSoup(resp.text, "html.parser")
     days_data: dict[str, dict] = {}
 
-    for cell in soup.select("td"):
-        day_link = cell.select_one("a[href*='kal_tgl']")
-        if not day_link:
+    cells = soup.select("td.k_tbl_td")
+    for cell in cells:
+        tgl_el = cell.select_one(".k_tgl")
+        if not tgl_el:
             continue
 
-        day_num_match = re.search(r"\d+", day_link.get_text(strip=True))
-        if not day_num_match:
+        day_match = re.search(r"\b([1-9]|[12][0-9]|3[01])\b", tgl_el.get_text(" ", strip=True))
+        if not day_match:
             continue
 
-        day_num = int(day_num_match.group())
+        day_num = int(day_match.group(1))
         date_str = f"{year:04d}-{month:02d}-{day_num:02d}"
 
-        raw_lines = [line.strip() for line in cell.get_text("\n").splitlines() if line.strip()]
-        celebration = raw_lines[1] if len(raw_lines) > 1 else "Hari Biasa"
+        perayaan_el = cell.select_one(".k_perayaan")
+        alkitab_el = cell.select_one(".k_alkitab")
+        pakaian_el = cell.select_one(".k_pakaian")
 
-        # Deteksi warna dari atribut class/style atau teks sel
-        cell_attr = " ".join(cell.get("class", [])) + " " + (cell.get("style") or "")
-        color = normalize_color(cell_attr)
+        celebration = (
+            re.sub(r"\s+", " ", perayaan_el.get_text(" ", strip=True))
+            if perayaan_el
+            else "Hari Biasa"
+        )
 
-        # Ekstrak pola rujukan ayat (mis. Yes. 26:1-6, Mzm. 118:1,8-9, Mat. 7:21,24-27)
-        joined_text = " | ".join(raw_lines)
+        pakaian_text = pakaian_el.get_text(" ", strip=True) if pakaian_el else ""
+        color = normalize_color(pakaian_text)
+
+        alkitab_text = alkitab_el.get_text(" | ", strip=True) if alkitab_el else ""
         refs = re.findall(
             r"(?:[1-3]\s?)?[A-Za-z]{2,4}\.?\s*\d+:\d+[\d,\-\sa-z]*",
-            joined_text,
+            alkitab_text,
         )
         cleaned_refs = [r for r in (normalize_reference(x) for x in refs) if r]
 
@@ -139,8 +151,13 @@ def fetch_month_schedule(year: int, month: int) -> dict[str, dict]:
             },
         }
 
-    return days_data
+    if not days_data:
+        print(
+            f"[DEBUG] {year}-{month:02d}: td.k_tbl_td={len(cells)}, "
+            f"len(html)={len(resp.text)}, title={soup.title.get_text(strip=True) if soup.title else '-'}"
+        )
 
+    return days_data
 
 def build_year(year: int) -> None:
     year_dir = BASE_OUTPUT_DIR / str(year)
