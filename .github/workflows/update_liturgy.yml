@@ -1,0 +1,43 @@
+name: Build Indonesia Catholic Liturgy JSON API
+
+on:
+  schedule:
+    # Berjalan otomatis setiap tanggal 1 pukul 01:00 UTC (08:00 WIB)
+    - cron: "0 1 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-liturgy-json:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate Liturgy JSON files
+        run: python scripts/build_liturgy.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/v1/
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan pada file JSON liturgi."
+          else
+            git commit -m "chore(liturgy): update ID-KWI liturgy JSON schedule"
+            git push
+          fi
