@@ -2,349 +2,287 @@
   "year": 2026,
   "month": 3,
   "calendar": "ID-KWI",
-  "generated_at": "2026-12-03T07:41:45.731464+00:00",
+  "generated_at": "2026-12-03T08:20:32.383927+00:00",
   "total_days": 31,
   "days": {
     "2026-03-01": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "HARI MINGGU PRAPASKAH II",
-      "readings": {
-        "reading_1": "Kej 12:1-4a",
-        "psalm": "Mzm 33:4-5,18-19,20,22",
-        "reading_2": "2Tim 1:8b-10",
-        "gospel": "Kel 13:17-14"
-      }
+      "reading_1": "Kej 12:1-4a",
+      "psalm": "Mzm 33:4-5,18-19,20,22",
+      "reading_2": "2Tim 1:8b-10",
+      "gospel": "Mat 17:1-9"
     },
     "2026-03-02": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan II Prapaskah",
-      "readings": {
-        "reading_1": "Dan 9:4b-10",
-        "psalm": "Mzm 79:8,9,11,13",
-        "reading_2": "Luk 6:36-38",
-        "gospel": "Kel 14:10-31"
-      }
+      "reading_1": "Dan 9:4b-10",
+      "psalm": "Mzm 79:8,9,11,13",
+      "reading_2": null,
+      "gospel": "Luk 6:36-38"
     },
     "2026-03-03": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan II Prapaskah",
-      "readings": {
-        "reading_1": null,
-        "psalm": null,
-        "reading_2": null,
-        "gospel": null
-      }
+      "reading_1": null,
+      "psalm": null,
+      "reading_2": null,
+      "gospel": null
     },
     "2026-03-04": {
       "season": "Adven/Prapaskah",
       "color": "Ungu",
       "celebration": "St. Kasimirus",
-      "readings": {
-        "reading_1": "Yer 18:18-20",
-        "psalm": "Mzm 31:5-6,14,15-16",
-        "reading_2": "Mat 20:17-28",
-        "gospel": "Kel 17:1-16"
-      }
+      "reading_1": "Yer 18:18-20",
+      "psalm": "Mzm 31:5-6,14,15-16",
+      "reading_2": null,
+      "gospel": "Mat 20:17-28"
     },
     "2026-03-05": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan II Prapaskah",
-      "readings": {
-        "reading_1": "Yer 17:5-10",
-        "psalm": "Mzm 1:1-2,3,4,6",
-        "reading_2": "Luk 16:19-31",
-        "gospel": "Kel 18:13- 27"
-      }
+      "reading_1": "Yer 17:5-10",
+      "psalm": "Mzm 1:1-2,3,4,6",
+      "reading_2": null,
+      "gospel": "Luk 16:19-31"
     },
     "2026-03-06": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan II Prapaskah",
-      "readings": {
-        "reading_1": "Kej 37:3-4,12-13a,17b-28",
-        "psalm": "Mzm 105:16-17,18-19,20-21",
-        "reading_2": "Mat 21:33-43,45-46",
-        "gospel": "Kel 19:1-19"
-      }
+      "reading_1": "Kej 37:3-4,12-13a,17b-28",
+      "psalm": "Mzm 105:16-17,18-19,20-21",
+      "reading_2": null,
+      "gospel": "Mat 21:33-43,45-46"
     },
     "2026-03-07": {
       "season": "Adven/Prapaskah",
       "color": "Ungu",
       "celebration": "St. Perpetua dan Felisitas Hari Sabtu Imam",
-      "readings": {
-        "reading_1": "Mi 7:14-15,18-20",
-        "psalm": "Mzm 103:1-2,3-4,9-10,11-12",
-        "reading_2": "Luk 15:1-3",
-        "gospel": "Kel 20:1-17"
-      }
+      "reading_1": "Mi 7:14-15,18-20",
+      "psalm": "Mzm 103:1-2,3-4,9-10,11-12",
+      "reading_2": null,
+      "gospel": "Luk 15:1-3"
     },
     "2026-03-08": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "HARI MINGGU PRAPASKAH III",
-      "readings": {
-        "reading_1": "Kel 17:3-7",
-        "psalm": "Mzm 95:1-2,6-7,8-9",
-        "reading_2": "Rm 5:1-2,5-8",
-        "gospel": "Kel 22:20-23"
-      }
+      "reading_1": "Kel 17:3-7",
+      "psalm": "Mzm 95:1-2,6-7,8-9",
+      "reading_2": "Rm 5:1-2,5-8",
+      "gospel": "Yoh 4:5-42"
     },
     "2026-03-09": {
       "season": "Adven/Prapaskah",
       "color": "Ungu",
       "celebration": "St. Fransiska Romana",
-      "readings": {
-        "reading_1": "2Raj 5:1-15a",
-        "psalm": "Mzm 42:2,3",
-        "reading_2": "Mzm 43:3,4",
-        "gospel": "Kel 24:1-18"
-      }
+      "reading_1": "2Raj 5:1-15a",
+      "psalm": "Mzm 42:2,3",
+      "reading_2": null,
+      "gospel": "Mzm 43:3,4"
     },
     "2026-03-10": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan III Prapaskah",
-      "readings": {
-        "reading_1": "Dan 3:25,34-43",
-        "psalm": "Mzm 25:4bc-5ab,6-7bc,8-9",
-        "reading_2": "Mat 18:21-35",
-        "gospel": "Kel 32:1-6"
-      }
+      "reading_1": "Dan 3:25,34-43",
+      "psalm": "Mzm 25:4bc-5ab,6-7bc,8-9",
+      "reading_2": null,
+      "gospel": "Mat 18:21-35"
     },
     "2026-03-11": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan III Prapaskah",
-      "readings": {
-        "reading_1": "Ul 4:1,5-9",
-        "psalm": "Mzm 147:12-13,15-16,19-20",
-        "reading_2": "Mat 5:17-19",
-        "gospel": "Kel 33:7-11"
-      }
+      "reading_1": "Ul 4:1,5-9",
+      "psalm": "Mzm 147:12-13,15-16,19-20",
+      "reading_2": null,
+      "gospel": "Mat 5:17-19"
     },
     "2026-03-12": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan III Prapaskah",
-      "readings": {
-        "reading_1": "Yer 7:23-28",
-        "psalm": "Mzm 95:1-2,6-7,8-9",
-        "reading_2": "Luk 11:14-23",
-        "gospel": "Kel 34:10-28"
-      }
+      "reading_1": "Yer 7:23-28",
+      "psalm": "Mzm 95:1-2,6-7,8-9",
+      "reading_2": null,
+      "gospel": "Luk 11:14-23"
     },
     "2026-03-13": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan III Prapaskah",
-      "readings": {
-        "reading_1": "Hos 14:2-10",
-        "psalm": "Mzm 81:6c-8a,8bc-9,10-11ab,14",
-        "reading_2": "Mrk 12:28b-34",
-        "gospel": "Kel 35:30-36"
-      }
+      "reading_1": "Hos 14:2-10",
+      "psalm": "Mzm 81:6c-8a,8bc-9,10-11ab,14",
+      "reading_2": null,
+      "gospel": "Mrk 12:28b-34"
     },
     "2026-03-14": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan III Prapaskah",
-      "readings": {
-        "reading_1": "Hos 6:1-6",
-        "psalm": "Mzm 51:3-4,18-19,20-21ab",
-        "reading_2": "Luk 18:9-14",
-        "gospel": "Kel 40:16-38"
-      }
+      "reading_1": "Hos 6:1-6",
+      "psalm": "Mzm 51:3-4,18-19,20-21ab",
+      "reading_2": null,
+      "gospel": "Luk 18:9-14"
     },
     "2026-03-15": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "HARI MINGGU PRAPASKAH IV",
-      "readings": {
-        "reading_1": "1Sam 16:1b,6-7,10-13a",
-        "psalm": "Mzm 23:1-3a,3b-4,5,6",
-        "reading_2": "Ef 5:8-14",
-        "gospel": "Im 8:1-17"
-      }
+      "reading_1": "1Sam 16:1b,6-7,10-13a",
+      "psalm": "Mzm 23:1-3a,3b-4,5,6",
+      "reading_2": "Ef 5:8-14",
+      "gospel": "Yoh 9:1-41"
     },
     "2026-03-16": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan IV Prapaskah",
-      "readings": {
-        "reading_1": "Yes 65:17-21",
-        "psalm": "Mzm 30:2,4,5-6,11-12a,13b",
-        "reading_2": "Yoh 4:43-54",
-        "gospel": "Im 16:2-28"
-      }
+      "reading_1": "Yes 65:17-21",
+      "psalm": "Mzm 30:2,4,5-6,11-12a,13b",
+      "reading_2": null,
+      "gospel": "Yoh 4:43-54"
     },
     "2026-03-17": {
       "season": "Adven/Prapaskah",
       "color": "Ungu",
       "celebration": "St. Patrisius",
-      "readings": {
-        "reading_1": "Yeh 47:1-9,12",
-        "psalm": "Mzm 46:2-3,5-6,8-9",
-        "reading_2": "Yoh 5:1-16",
-        "gospel": "Im 19:1-18"
-      }
+      "reading_1": "Yeh 47:1-9,12",
+      "psalm": "Mzm 46:2-3,5-6,8-9",
+      "reading_2": null,
+      "gospel": "Yoh 5:1-16"
     },
     "2026-03-18": {
       "season": "Adven/Prapaskah",
       "color": "Ungu",
       "celebration": "St. Sirillus dr Yerusalem",
-      "readings": {
-        "reading_1": "Yes 49:8-15",
-        "psalm": "Mzm 145:8-9,13cd-14,17-18",
-        "reading_2": "Yoh 5:17-30",
-        "gospel": "Im 26:3-17"
-      }
+      "reading_1": "Yes 49:8-15",
+      "psalm": "Mzm 145:8-9,13cd-14,17-18",
+      "reading_2": null,
+      "gospel": "Yoh 5:17-30"
     },
     "2026-03-19": {
       "season": "Masa Biasa",
       "color": "Putih",
       "celebration": "HARI RAYA St. Yosef, suami St. Perawan Maria",
-      "readings": {
-        "reading_1": "2Sam 7:4-5a",
-        "psalm": "Mzm 89:2-3",
-        "reading_2": "Rm 4:13",
-        "gospel": "Ibr 11:1-16"
-      }
+      "reading_1": "2Sam 7:4-5a",
+      "psalm": "Mzm 89:2-3",
+      "reading_2": null,
+      "gospel": "Rm 4:13"
     },
     "2026-03-20": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan IV Prapaskah",
-      "readings": {
-        "reading_1": "Keb 2:1a,12-22",
-        "psalm": "Mzm 34:17-18,19-20,21,23",
-        "reading_2": "Yoh 7:1-2,10,25-30",
-        "gospel": "Bil 9:15-10"
-      }
+      "reading_1": "Keb 2:1a,12-22",
+      "psalm": "Mzm 34:17-18,19-20,21,23",
+      "reading_2": null,
+      "gospel": "Yoh 7:1-2,10,25-30"
     },
     "2026-03-21": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan IV Prapaskah",
-      "readings": {
-        "reading_1": "Yer 11:18-20",
-        "psalm": "Mzm 7:2-3,9bc-10,11-12",
-        "reading_2": "Yoh 7:40-53",
-        "gospel": "Bil 11:4-6"
-      }
+      "reading_1": "Yer 11:18-20",
+      "psalm": "Mzm 7:2-3,9bc-10,11-12",
+      "reading_2": null,
+      "gospel": "Yoh 7:40-53"
     },
     "2026-03-22": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "HARI MINGGU PRAPASKAH V",
-      "readings": {
-        "reading_1": "Yeh 37:12-14",
-        "psalm": "Mzm 130:1-2,3-4ab,4c-6,7-8",
-        "reading_2": "Rm 8:8-11",
-        "gospel": "Bil 12:1-15"
-      }
+      "reading_1": "Yeh 37:12-14",
+      "psalm": "Mzm 130:1-2,3-4ab,4c-6,7-8",
+      "reading_2": "Rm 8:8-11",
+      "gospel": "Yoh 11:1-45"
     },
     "2026-03-23": {
       "season": "Adven/Prapaskah",
       "color": "Ungu",
       "celebration": "St. Turibius dr Mogrovejo",
-      "readings": {
-        "reading_1": "Dan 13:1-9,15-17,19-30,33-62",
-        "psalm": "Dan 13:41c-62",
-        "reading_2": "Mzm 23:1-3a,3b-4,5,6",
-        "gospel": "Bil 12:16-13"
-      }
+      "reading_1": "Dan 13:1-9,15-17,19-30,33-62",
+      "psalm": "Dan 13:41c-62",
+      "reading_2": null,
+      "gospel": "Mzm 23:1-3a,3b-4,5,6"
     },
     "2026-03-24": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan V Prapaskah",
-      "readings": {
-        "reading_1": "Bil 21:4-9",
-        "psalm": "Mzm 102:2-3,16-18,19-21",
-        "reading_2": "Yoh 8:21-30",
-        "gospel": "Bil 14:1-25"
-      }
+      "reading_1": "Bil 21:4-9",
+      "psalm": "Mzm 102:2-3,16-18,19-21",
+      "reading_2": null,
+      "gospel": "Yoh 8:21-30"
     },
     "2026-03-25": {
       "season": "Masa Biasa",
       "color": "Putih",
       "celebration": "HARI RAYA KABAR SUKACITA",
-      "readings": {
-        "reading_1": "Yes 7:10-14",
-        "psalm": "Mzm 40:7-8a",
-        "reading_2": "Ibr 10:4-10",
-        "gospel": "1Taw 17:1-15"
-      }
+      "reading_1": "Yes 7:10-14",
+      "psalm": "Mzm 40:7-8a",
+      "reading_2": null,
+      "gospel": "Ibr 10:4-10"
     },
     "2026-03-26": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan V Prapaskah",
-      "readings": {
-        "reading_1": "Kej 17:3-9",
-        "psalm": "Mzm 105:4-5,6-7,8-9",
-        "reading_2": "Yoh 8:51-59",
-        "gospel": "Bil 20:1-13"
-      }
+      "reading_1": "Kej 17:3-9",
+      "psalm": "Mzm 105:4-5,6-7,8-9",
+      "reading_2": null,
+      "gospel": "Yoh 8:51-59"
     },
     "2026-03-27": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan V Prapaskah",
-      "readings": {
-        "reading_1": "Yer 20:10-13",
-        "psalm": "Mzm 18:2-3a,3bc-4,5-6,7",
-        "reading_2": "Yoh 10:31-42",
-        "gospel": "Bil 22:1-8a"
-      }
+      "reading_1": "Yer 20:10-13",
+      "psalm": "Mzm 18:2-3a,3bc-4,5-6,7",
+      "reading_2": null,
+      "gospel": "Yoh 10:31-42"
     },
     "2026-03-28": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "Hari Biasa Pekan V Prapaskah",
-      "readings": {
-        "reading_1": "Yeh 37:21-28",
-        "psalm": "Yer 31:10,11-12ab,13",
-        "reading_2": "Yoh 11:45-56",
-        "gospel": "Bil 24:1-19"
-      }
+      "reading_1": "Yeh 37:21-28",
+      "psalm": "Yer 31:10,11-12ab,13",
+      "reading_2": null,
+      "gospel": "Yoh 11:45-56"
     },
     "2026-03-29": {
       "season": "Prapaskah",
       "color": "Merah",
       "celebration": "HARI MINGGU PALMA MENGENANGKAN SENGSARA TUHAN",
-      "readings": {
-        "reading_1": "Mat 21:1-11",
-        "psalm": "Yes 50:4-7",
-        "reading_2": "Mzm 22:8-9,17-18a,19-20,23-24",
-        "gospel": "Yer 22:1-8"
-      }
+      "reading_1": "Mat 21:1-11",
+      "psalm": "Yes 50:4-7",
+      "reading_2": "Mzm 22:8-9,17-18a,19-20,23-24",
+      "gospel": "Flp 2:6-11"
     },
     "2026-03-30": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "HARI SENIN DALAM PEKAN SUCI",
-      "readings": {
-        "reading_1": "Yes 42:1-7",
-        "psalm": "Mzm 27:1",
-        "reading_2": "Yoh 12:1-11",
-        "gospel": "Yer 26:1-15"
-      }
+      "reading_1": "Yes 42:1-7",
+      "psalm": "Mzm 27:1",
+      "reading_2": null,
+      "gospel": "Yoh 12:1-11"
     },
     "2026-03-31": {
       "season": "Prapaskah",
       "color": "Ungu",
       "celebration": "HARI SELASA DALAM PEKAN SUCI",
-      "readings": {
-        "reading_1": "Yes 49:1-6",
-        "psalm": "Mzm 71:1-2",
-        "reading_2": "Yoh 13:21-33",
-        "gospel": "Yer 8:13-9"
-      }
+      "reading_1": "Yes 49:1-6",
+      "psalm": "Mzm 71:1-2",
+      "reading_2": null,
+      "gospel": "Yoh 13:21-33"
     }
   }
 }
